@@ -57,7 +57,7 @@ function App() {
           </>
         ) : (
           <>
-            <h1 className="love-text">I knew you’d say yes! 💘</h1>
+            <h1 className="love-text">I knew you’d say YES! 💘</h1>
 
             <div className="hearts">
               {hearts.map((_, i) => (
